@@ -3,7 +3,6 @@ import Hero from './components/Hero';
 import Menu from './components/Menu';
 import Gallery from './components/Gallery';
 import VideoPlayer from './components/VideoPlayer';
-import Coupons from './components/Coupons';
 import Letter from './components/Letter';
 
 function App() {
@@ -19,8 +18,6 @@ function App() {
         return <Gallery onBack={() => setCurrentView('menu')} />;
       case 'video':
         return <VideoPlayer onBack={() => setCurrentView('menu')} />;
-      case 'coupons':
-        return <Coupons onBack={() => setCurrentView('menu')} />;
       case 'letter':
         return <Letter onHome={() => setCurrentView('hero')} />;
       default:

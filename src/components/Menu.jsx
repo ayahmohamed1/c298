@@ -1,11 +1,10 @@
-import { ArrowDown, Heart } from 'lucide-react';
+import { ArrowDown } from 'lucide-react';
 import hart1 from '../assets/hart1.png'
 
 function Menu({ onNavigate }) {
   const navItems = [
     { id: 'gallery', label: 'Memories' },
     { id: 'video', label: 'Our Song' },
-    { id: 'coupons', label: 'Coupons' },
     { id: 'letter', label: 'A Letter' }
   ];
 

@@ -70,24 +70,6 @@
   background-position: -6px -6px;
 }
 
-.real-ticket {
-  background-color: #e2dfd8;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
-  /* The mask creates perforated jagged edges on left and right */
-  -webkit-mask-image: linear-gradient(to right, transparent 8px, black 8px, black calc(100% - 8px), transparent calc(100% - 8px)),
-    radial-gradient(circle at 0px 8px, transparent 5px, black 5.5px),
-    radial-gradient(circle at 100% 8px, transparent 5px, black 5.5px);
-  -webkit-mask-size: 100% 100%, 8px 16px, 8px 16px;
-  -webkit-mask-position: 0 0, 0 0, 100% 0;
-  -webkit-mask-repeat: no-repeat, repeat-y, repeat-y;
-  mask-image: linear-gradient(to right, transparent 8px, black 8px, black calc(100% - 8px), transparent calc(100% - 8px)),
-    radial-gradient(circle at 0px 8px, transparent 5px, black 5.5px),
-    radial-gradient(circle at 100% 8px, transparent 5px, black 5.5px);
-  mask-size: 100% 100%, 8px 16px, 8px 16px;
-  mask-position: 0 0, 0 0, 100% 0;
-  mask-repeat: no-repeat, repeat-y, repeat-y;
-}
-
 .stamp-paper {
   background-color: #fdfbf7;
   /* Perforated inward edges on all 4 sides */
